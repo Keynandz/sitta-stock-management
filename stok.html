@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stok Bahan Ajar - SITTA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .image-modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .image-modal-content {
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            border-radius: 16px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.5);
+        }
+        .close-image-modal {
+            position: absolute;
+            top: 25px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 45px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            background: none;
+            border: none;
+        }
+        .close-image-modal:hover {
+            color: #bbb;
+        }
+        .table-img {
+            width: 55px;
+            height: 55px;
+            object-fit: cover;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.2s;
+            border: 2px solid #e2e8f0;
+        }
+        .table-img:hover {
+            transform: scale(1.05);
+            border-color: #1a6d4c;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <div class="dashboard-container">
+            <aside class="sidebar">
+                <div>
+                    <div class="logo-sidebar"><i class="fas fa-book"></i> <span>SITTA UT</span></div>
+                    <ul class="nav-menu">
+                        <li class="nav-item"><a href="dashboard.html" class="nav-link"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                        <li class="nav-item"><a href="stok.html" class="nav-link active"><i class="fas fa-boxes"></i> Informasi Bahan Ajar</a></li>
+                        <li class="nav-item"><a href="tracking.html" class="nav-link"><i class="fas fa-shipping-fast"></i> Tracking Pengiriman</a></li>
+                        <li class="nav-item"><a href="laporan.html" class="nav-link"><i class="fas fa-chart-bar"></i> Laporan</a></li>
+                    </ul>
+                </div>
+                <div id="logoutButton" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</div>
+            </aside>
+            <main class="main-content">
+                <div class="greeting-card">
+                    <h2>Informasi Stok Bahan Ajar</h2>
+                    <p>Data stok bahan ajar seluruh UPBJJ | Klik gambar cover untuk memperbesar</p>
+                </div>
+                <div class="panel-card">
+                    <div id="formContainer"></div>
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Kode Lokasi</th>
+                                    <th>Kode Barang</th>
+                                    <th>Nama Barang</th>
+                                    <th>Jenis</th>
+                                    <th>Edisi</th>
+                                    <th>Stok</th>
+                                    <th>Cover Buku</th>
+                                </tr>
+                            </thead>
+                            <tbody id="stokTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <div id="imageViewerModal" class="image-modal">
+        <button class="close-image-modal" id="closeImageViewer">&times;</button>
+        <img class="image-modal-content" id="fullImagePreview" alt="Preview Cover">
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/stok.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

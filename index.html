@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>SITTA UT - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="logo-icon">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <h1>SITTA</h1>
+                <p>Sistem Informasi Tiras & Transaksi Bahan Ajar</p>
+            </div>
+            <form id="loginForm">
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="email" placeholder="Email" autocomplete="email" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="password" placeholder="Password" autocomplete="current-password" required>
+                </div>
+                <button type="submit" class="btn-primary">Login</button>
+                <div class="auth-links">
+                    <button type="button" id="lupaPasswordBtn" class="link-btn">Lupa Password?</button>
+                    <span>|</span>
+                    <button type="button" id="daftarBtn" class="link-btn">Daftar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="modalLupa" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeLupa">&times;</span>
+            <h3><i class="fas fa-key"></i> Lupa Password</h3>
+            <p>Silakan hubungi administrator UT untuk reset password atau gunakan email terdaftar.</p>
+            <div class="info-contact">
+                <i class="fas fa-envelope"></i> support@ut.ac.id
+            </div>
+        </div>
+    </div>
+
+    <div id="modalDaftar" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeDaftar">&times;</span>
+            <h3><i class="fas fa-user-plus"></i> Pendaftaran UPBJJ / Pengguna Baru</h3>
+            <p>Pendaftaran hanya dilakukan oleh admin pusat. Silakan hubungi bagian administrasi.</p>
+            <div class="info-contact">
+                <i class="fas fa-phone-alt"></i> (021) 78812345
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
