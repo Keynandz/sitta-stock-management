@@ -1,7 +1,6 @@
 # SITTA Stock Management
 
-Ananda Purnomo - 052714972
-Sistem Informasi Manajemen Stok Bahan Ajar untuk Universitas Terbuka (SITTA)
+Ananda Purnomo - 052714972 | Sistem Informasi Manajemen Stok Bahan Ajar untuk Universitas Terbuka (SITTA)
 
 ## 📋 Deskripsi Proyek
 
