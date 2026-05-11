@@ -141,4 +141,3 @@ sitta-stock-management/
 Dikembangkan untuk memenuhi Tugas Praktik Mata Kuliah Pengembangan Website.
 
 **Dibuat dengan ❤️ untuk Tugas Praktik SITTA**
-```
